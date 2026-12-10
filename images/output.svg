@@ -1,8 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="662" height="246" viewBox="0 0 331 123">
-<rect width="331" height="123" fill="#ffffff"/>
-<g fill="#111111" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13.5" font-weight="400">
-<text x="8" y="24">Enter the message: THILAK</text>
-<text x="8" y="50">Enter the key: HI</text>
-<text x="8" y="84">Encrypted Message: APPTHS</text>
-<text x="8" y="112">Decrypted Message: THILAK</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="184" viewBox="0 0 620 184">
+<rect width="620" height="184" rx="12" fill="#111827"/>
+<g font-family="monospace" font-size="18" font-weight="400">
+<text x="32" y="46" fill="#f9fafb">Enter the message: THILAK</text>
+<text x="32" y="78" fill="#f9fafb">Enter the key: HI</text>
+<text x="32" y="110" fill="#f9fafb">Encrypted Message: APPTHS</text>
+<text x="32" y="142" fill="#f9fafb">Decrypted Message: THILAK</text>
+</g>
+</svg>
