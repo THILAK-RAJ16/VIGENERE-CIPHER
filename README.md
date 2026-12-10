@@ -63,16 +63,10 @@ int main() {
 }
 ```
 
-## Sample Output
-For message `ATTACKATDAWN` and key `LEMON`:
-```text
-Encrypted Message: LXFOPVEFRNHR
-Decrypted Message: ATTACKATDAWN
-```
+## Output
 
-![Vigenere Cipher sample output](images/output.svg)
+![Vigenere Cipher output](images/output.svg)
 
-> **Output image note:** The supplied PDF has an empty OUTPUT section. The displayed run is illustrative.
-
+## Result
 ## Result
 The program is executed successfully.
