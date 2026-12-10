@@ -68,5 +68,4 @@ int main() {
 ![Vigenere Cipher output](images/output.svg)
 
 ## Result
-## Result
 The program is executed successfully.
